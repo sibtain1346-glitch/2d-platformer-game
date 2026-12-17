@@ -1,6 +1,8 @@
 # Skybound
 
-**Jump, explore, and conquer** in a neon 2D platforming adventure. Run across floating islands, collect star crystals, stomp slimes, activate checkpoints, and find the portal through three worlds.
+![Skybound gameplay](skybound.JPG)
+
+Explore three floating-island worlds in **Skybound**, a neon 2D platformer. Run, double-jump, and dash between platforms, collect star crystals, stomp slimes, activate checkpoints, and unlock each world's portal.
 
 ## Get started
 
